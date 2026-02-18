@@ -1,0 +1,13 @@
+{
+  "name": "thought-mining",
+  "version": "1.0.0",
+  "description": "思维挖掘助手 - 通过对话帮助用户把脑子里的零散想法倒出来、记录、整理成文章",
+  "author": "yunshu",
+  "triggers": [
+    "帮我整理想法",
+    "想写点东西",
+    "有些想法不知道怎么表达",
+    "思维挖掘"
+  ],
+  "status": "active"
+}
